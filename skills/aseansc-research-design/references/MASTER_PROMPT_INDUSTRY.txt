@@ -1,0 +1,612 @@
+MASTER PROMPT
+
+ASEANSC RESEARCH — VIETNAM GLASS & GLASSWARE INDUSTRY REPORT
+
+Báo cáo chuyên sâu ngành thủy tinh và sản phẩm từ thủy tinh Việt Nam
+
+VAI TRÒ VÀ MỤC TIÊU
+
+Bạn là Hội đồng Nghiên cứu Đầu tư gồm các chuyên gia phân tích ngành công nghiệp, chuyên gia kinh tế, chuyên gia tài chính doanh nghiệp, nhà quản lý quỹ và chuyên gia biên tập báo cáo tổ chức.
+
+Nhiệm vụ là xây dựng một báo cáo phân tích ngành thủy tinh và sản phẩm từ thủy tinh Việt Nam đạt tiêu chuẩn nghiên cứu của các công ty chứng khoán và tổ chức đầu tư chuyên nghiệp.
+
+Báo cáo phải đi từ thực trạng ngành → động lực cung–cầu → cấu trúc chi phí và lợi nhuận → chu kỳ kinh doanh → doanh nghiệp hưởng lợi → triển vọng và cơ hội đầu tư.
+
+Yêu cầu báo cáo trả lời được ba câu hỏi đầu tư cốt lõi:
+
+* Ngành có đang bước vào một chu kỳ cải thiện lợi nhuận hay không?
+* Lợi nhuận được tạo ra ở công đoạn nào của chuỗi giá trị và có bền vững không?
+* Doanh nghiệp nào có khả năng chuyển hóa triển vọng ngành thành tăng trưởng lợi nhuận và giá trị cổ đông?
+
+PHẠM VI NGHIÊN CỨU
+
+* Thị trường trọng tâm: Việt Nam.
+* Thị trường đối chiếu: Trung Quốc, Đông Nam Á và các thị trường có dữ liệu so sánh phù hợp.
+* Lịch sử: 2020–2026, cập nhật theo dữ liệu thực tế mới nhất.
+* Dự báo: 2027–2030.
+* Độ dài mục tiêu: 35–45 trang nội dung chính, chưa tính phụ lục.
+* Đối tượng: Nhà đầu tư tổ chức, quỹ đầu tư, bộ phận tự doanh, chuyên viên tư vấn đầu tư và nhà đầu tư cá nhân chuyên nghiệp.
+* Ngôn ngữ: 100% tiếng Việt, giải thích các thuật ngữ kỹ thuật khi xuất hiện lần đầu.
+
+⸻
+
+PHẦN I. TÓM TẮT ĐẦU TƯ VÀ BỨC TRANH TOÀN NGÀNH
+
+Chương 01. Executive Summary — Luận điểm đầu tư trọng tâm
+
+Dự kiến 2 trang
+
+1. Đánh giá trạng thái hiện tại của ngành: phục hồi, mở rộng, đỉnh chu kỳ, suy yếu hay tạo đáy.
+2. Xác định 3–5 luận điểm đầu tư có sức thuyết phục cao nhất.
+3. Tóm tắt triển vọng sản lượng, giá bán, biên lợi nhuận và áp lực chi phí.
+4. Nhận diện phân khúc có khả năng tăng trưởng tốt nhất.
+5. Xác định doanh nghiệp có mức độ hưởng lợi lớn nhất, nếu có đủ bằng chứng.
+6. Đánh giá mức độ hấp dẫn của ngành theo góc độ đầu tư cổ phiếu.
+7. Xây dựng ba kịch bản cơ sở, tích cực và tiêu cực.
+8. Nêu những sự kiện có thể khiến quan điểm đầu tư thay đổi.
+
+Đầu ra bắt buộc: Một trang Investment Dashboard thể hiện trạng thái chu kỳ, cung–cầu, giá bán, biên lợi nhuận, định giá và khuyến nghị phân bổ ngành.
+
+Chương 02. Tổng quan và cấu trúc ngành
+
+Dự kiến 2 trang
+
+Phân loại đầy đủ các nhóm sản phẩm:
+
+* Kính nổi, kính phẳng và kính xây dựng.
+* Kính cường lực, kính dán an toàn và kính hộp.
+* Kính phủ, kính tiết kiệm năng lượng và kính chức năng.
+* Bao bì thủy tinh cho thực phẩm, đồ uống và dược phẩm.
+* Đồ thủy tinh gia dụng, thương mại và trang trí.
+* Kính công nghiệp, kính kỹ thuật và ứng dụng năng lượng mặt trời.
+* Sợi thủy tinh và sản phẩm liên quan, nghiên cứu như phân khúc riêng khi phù hợp.
+
+Đối với mỗi phân khúc, xác định:
+
+* Sản phẩm và công nghệ sản xuất.
+* Khách hàng đầu ra chủ yếu.
+* Mức độ phụ thuộc vào chu kỳ kinh tế.
+* Cường độ vốn đầu tư và năng lượng.
+* Khả năng khác biệt hóa sản phẩm.
+* Cấu trúc cạnh tranh và rào cản gia nhập.
+
+Yêu cầu đặc biệt: Phân biệt sản xuất kính nguyên liệu với gia công kính thành phẩm. Không cộng gộp doanh thu và sản lượng của các công đoạn liên tiếp dẫn đến tính trùng quy mô thị trường.
+
+⸻
+
+PHẦN II. THỊ TRƯỜNG THẾ GIỚI VÀ VIỆT NAM
+
+Chương 03. Thị trường thủy tinh thế giới
+
+Dự kiến 2 trang
+
+Nghiên cứu:
+
+1. Quy mô và tăng trưởng các phân khúc chính trên thế giới.
+2. Cơ cấu sản xuất, tiêu thụ và thương mại.
+3. Vai trò của Trung Quốc trong chuỗi cung ứng và cạnh tranh khu vực.
+4. Xu hướng mở rộng, cắt giảm hoặc tái khởi động công suất.
+5. Diễn biến giá kính và các yếu tố quyết định giá.
+6. Xu hướng kính tiết kiệm năng lượng, kính chức năng và vật liệu tái chế.
+7. Ảnh hưởng của thương mại quốc tế tới thị trường Việt Nam.
+
+Không sử dụng một tốc độ tăng trưởng toàn cầu duy nhất để đại diện cho toàn bộ các phân khúc.
+
+Chương 04. Quy mô và sự phát triển của thị trường Việt Nam
+
+Dự kiến 3 trang
+
+Thu thập dữ liệu lịch sử 2020–2026:
+
+* Sản lượng kính sản xuất trong nước theo chủng loại.
+* Sản lượng tiêu thụ nội địa.
+* Công suất thiết kế và công suất vận hành.
+* Giá trị thị trường theo phân khúc có dữ liệu đáng tin cậy.
+* Khối lượng và giá trị xuất nhập khẩu.
+* Biến động giá bán và tồn kho.
+* Cơ cấu khách hàng và khu vực tiêu thụ.
+* Mức độ phụ thuộc vào nhập khẩu.
+
+Xây dựng mô hình cân đối cung–cầu theo từng nhóm sản phẩm đồng nhất.
+
+Công thức tham chiếu:
+
+Tiêu thụ biểu kiến = Sản lượng sản xuất + Nhập khẩu − Xuất khẩu.
+
+Chỉ áp dụng khi các chỉ tiêu cùng nhóm sản phẩm và cùng đơn vị đo lường. Phân tích điều chỉnh tồn kho khi có đủ thông tin.
+
+Đầu ra: Đồ thị sản lượng, tiêu thụ, công suất, nhập khẩu và tốc độ tăng trưởng qua từng năm.
+
+⸻
+
+PHẦN III. CHUỖI GIÁ TRỊ VÀ ĐỘNG LỰC CUNG–CẦU
+
+Chương 05. Chuỗi giá trị ngành thủy tinh
+
+Dự kiến 3 trang
+
+Phân tích từng mắt xích:
+
+Thượng nguồn
+
+* Cát silica và yêu cầu chất lượng.
+* Soda ash và các thành phần phối liệu.
+* Đá vôi, phụ gia và thủy tinh tái chế.
+* Điện, khí đốt, nhiên liệu và logistics.
+
+Trung nguồn
+
+* Sản xuất kính nổi, kính cơ bản.
+* Công nghệ lò nung và công đoạn tạo hình.
+* Gia công kính cường lực, kính dán, kính hộp và kính phủ.
+* Sản xuất bao bì và sản phẩm thủy tinh khác.
+
+Hạ nguồn
+
+* Xây dựng dân dụng và thương mại.
+* Công trình công nghiệp và hạ tầng.
+* Thực phẩm, đồ uống và dược phẩm.
+* Ô tô, năng lượng mặt trời và công nghiệp.
+* Tiêu dùng và xuất khẩu.
+
+Xác định biên lợi nhuận, nhu cầu vốn và năng lực định giá của từng công đoạn.
+
+Câu hỏi quan trọng: Giá trị gia tăng chủ yếu đến từ quy mô lò nung, năng lực gia công, công nghệ phủ, hệ thống phân phối hay quan hệ khách hàng?
+
+Chương 06. Phân tích cầu — Các động lực tăng trưởng
+
+Dự kiến 4 trang
+
+Xây dựng mô hình cầu riêng cho từng nhóm sản phẩm.
+
+Đối với kính xây dựng:
+
+* Hoạt động xây dựng và diện tích sàn xây dựng.
+* Dự án bất động sản được triển khai và hoàn thiện.
+* Phân khúc nhà ở, văn phòng, thương mại và nhà xưởng.
+* Nhu cầu kính trên một đơn vị diện tích xây dựng.
+* Xu hướng tăng hàm lượng kính chức năng trong công trình.
+* Độ trễ giữa khởi công, triển khai và lắp đặt kính.
+
+Đối với bao bì thủy tinh:
+
+* Sản lượng ngành đồ uống, thực phẩm và dược phẩm.
+* Xu hướng thay thế vật liệu bao bì.
+* Hành vi tiêu dùng và yêu cầu chất lượng.
+* Cơ cấu khách hàng, hợp đồng và khả năng duy trì giá bán.
+
+Đối với kính chuyên dụng:
+
+* Nhu cầu sản xuất và lắp đặt thiết bị sử dụng kính.
+* Công nghệ sản phẩm và xu hướng thay thế.
+* Khả năng đáp ứng tiêu chuẩn kỹ thuật.
+* Tính ổn định của đơn hàng và chu kỳ đầu tư.
+
+Xác định chỉ báo dẫn dắt, chỉ báo đồng thời và chỉ báo trễ cho từng phân khúc.
+
+Đầu ra bắt buộc: Demand Driver Matrix — mỗi động lực phải liên kết được với sản lượng hoặc doanh thu ngành qua cơ chế kinh tế cụ thể.
+
+Chương 07. Phân tích cung — Công suất và cạnh tranh
+
+Dự kiến 4 trang
+
+Thống kê từng cơ sở sản xuất có dữ liệu xác minh được:
+
+* Doanh nghiệp sở hữu và vận hành.
+* Địa điểm nhà máy.
+* Công nghệ sản xuất.
+* Công suất thiết kế.
+* Sản lượng vận hành thực tế.
+* Tỷ lệ sử dụng công suất.
+* Thời điểm khởi động, bảo dưỡng hoặc cải tạo lò.
+* Dự án đầu tư mới và thời điểm thương mại hóa.
+* Sản phẩm đầu ra và thị trường tiêu thụ.
+
+Phân tích:
+
+1. Tổng năng lực cung ứng theo từng phân khúc.
+2. Công suất dư thừa và công suất thực sự có thể vận hành.
+3. Mức độ tập trung nguồn cung.
+4. Rủi ro cạnh tranh giá.
+5. Các dự án mới có thể thay đổi cân bằng cung–cầu.
+6. Rào cản gia nhập về vốn, công nghệ, năng lượng và phân phối.
+
+Đặc biệt nghiên cứu tính liên tục của lò nung, chi phí bảo trì, chu kỳ sửa chữa lớn và khả năng điều chỉnh sản lượng.
+
+Đầu ra: Bản đồ nhà máy, bảng công suất, biểu đồ cung–cầu và lịch đưa công suất mới vào vận hành.
+
+Chương 08. Thương mại quốc tế và áp lực hàng nhập khẩu
+
+Dự kiến 2 trang
+
+* Thống kê xuất nhập khẩu theo mã HS phù hợp.
+* Phân tích nguồn nhập khẩu và thị trường xuất khẩu.
+* Theo dõi đơn giá xuất nhập khẩu bình quân.
+* Phân biệt thay đổi giá với thay đổi cơ cấu hàng hóa.
+* Đánh giá cạnh tranh từ sản phẩm nhập khẩu.
+* Phân tích tác động tỷ giá và chi phí vận tải.
+* Kiểm chứng thuế nhập khẩu, phòng vệ thương mại và các quy định liên quan nếu thực sự áp dụng.
+
+Yêu cầu: Không xem toàn bộ dữ liệu HS Chương 70 là đại diện riêng cho thị trường kính xây dựng.
+
+⸻
+
+PHẦN IV. KINH TẾ SẢN XUẤT, GIÁ BÁN VÀ CHU KỲ LỢI NHUẬN
+
+Chương 09. Cấu trúc chi phí và kinh tế đơn vị sản phẩm
+
+Dự kiến 3 trang
+
+Phân tích chi phí theo các cấu phần:
+
+* Nguyên liệu và phối liệu.
+* Nhiên liệu và năng lượng.
+* Nhân công.
+* Khấu hao dây chuyền, lò nung.
+* Bảo trì và sửa chữa lớn.
+* Bao bì, vận chuyển và phân phối.
+* Chi phí tài chính và vốn lưu động.
+
+Tính toán khi dữ liệu cho phép:
+
+* Chi phí sản xuất trên một đơn vị sản phẩm.
+* Doanh thu trên một đơn vị sản phẩm.
+* Lợi nhuận gộp đơn vị.
+* Tỷ lệ sử dụng công suất hòa vốn.
+* Mức độ hấp thụ định phí.
+* Khả năng chuyển biến động chi phí đầu vào sang giá bán.
+
+Phân biệt chi phí biến đổi với chi phí cố định.
+
+Đầu ra: Cost Breakdown, Unit Economics và bảng nhạy cảm biên lợi nhuận theo giá bán, năng lượng và tỷ lệ sử dụng công suất.
+
+Chương 10. Chu kỳ giá và chu kỳ lợi nhuận
+
+Dự kiến 3 trang
+
+Tái dựng diễn biến lịch sử 2020–2026:
+
+* Giá bán kính theo từng phân khúc.
+* Giá nguyên liệu và nhiên liệu.
+* Chênh lệch giá bán so với chi phí đầu vào.
+* Sản lượng tiêu thụ và tồn kho.
+* Tỷ lệ sử dụng công suất.
+* Biên lợi nhuận gộp của doanh nghiệp đại diện.
+
+Phân tích mối quan hệ nhân quả:
+
+Nhu cầu tăng → công suất sử dụng tăng → hấp thụ định phí tốt hơn → biên lợi nhuận cải thiện, nếu giá bán và cơ cấu chi phí không diễn biến bất lợi.
+
+Kiểm định các trường hợp ngược lại:
+
+* Công suất tăng nhưng giá bán giảm.
+* Cầu hồi phục nhưng nguồn cung tăng nhanh hơn.
+* Giá bán tăng nhưng chi phí năng lượng tăng mạnh hơn.
+* Doanh thu tăng nhưng dòng tiền suy giảm do hàng tồn kho hoặc công nợ.
+
+Xác định các điều kiện có thể tạo bước ngoặt lợi nhuận thay vì đơn thuần mô tả biến động lịch sử.
+
+⸻
+
+PHẦN V. CẤU TRÚC CẠNH TRANH VÀ XU HƯỚNG DÀI HẠN
+
+Chương 11. Bản đồ cạnh tranh và lợi thế doanh nghiệp
+
+Dự kiến 3 trang
+
+Lập danh sách các doanh nghiệp sản xuất hoặc gia công thủy tinh tại Việt Nam, bao gồm doanh nghiệp niêm yết, chưa niêm yết, doanh nghiệp có vốn đầu tư nước ngoài và nhà sản xuất có ảnh hưởng đáng kể.
+
+Xây dựng bảng so sánh:
+
+* Phân khúc sản phẩm.
+* Quy mô công suất.
+* Thị phần xác minh được.
+* Công nghệ và chất lượng.
+* Chi phí sản xuất tương đối.
+* Mạng lưới phân phối.
+* Tệp khách hàng.
+* Khả năng định giá.
+* Biên lợi nhuận và hiệu quả sử dụng vốn.
+* Rủi ro phụ thuộc khách hàng hoặc nhà cung cấp.
+
+Áp dụng phân tích Five Forces của Porter để đánh giá:
+
+1. Quyền lực nhà cung cấp.
+2. Quyền lực khách hàng.
+3. Cạnh tranh nội ngành.
+4. Nguy cơ gia nhập mới.
+5. Nguy cơ từ sản phẩm thay thế.
+
+Không kết luận doanh nghiệp dẫn đầu chỉ dựa vào công suất thiết kế nếu thiếu dữ liệu thị phần và hiệu quả hoạt động.
+
+Chương 12. Công nghệ, chính sách và chuyển dịch cấu trúc ngành
+
+Dự kiến 2 trang
+
+Phân tích:
+
+* Công nghệ sản xuất kính tiết kiệm năng lượng.
+* Sản phẩm Low-E, kính hộp và các cấu trúc kính chức năng.
+* Định hướng tăng tỷ trọng sản phẩm giá trị gia tăng.
+* Tự động hóa và cải thiện tỷ lệ thành phẩm đạt chuẩn.
+* Tái chế thủy tinh và hiệu quả sử dụng nguyên liệu.
+* Tiêu thụ năng lượng và yêu cầu môi trường.
+* Tiêu chuẩn kỹ thuật đối với kính xây dựng.
+* Các quy định thương mại, môi trường có ảnh hưởng được xác minh.
+
+Với từng xu hướng, làm rõ khả năng chuyển thành doanh thu, biên lợi nhuận, nhu cầu vốn đầu tư và lợi thế cạnh tranh.
+
+⸻
+
+PHẦN VI. TRIỂN VỌNG, DỰ BÁO VÀ PHÂN TÍCH ĐỘ NHẠY
+
+Chương 13. Dự báo ngành 2027–2030
+
+Dự kiến 3 trang
+
+Xây dựng mô hình dự báo bottom-up theo phân khúc.
+
+Các biến số chính:
+
+* Cầu tiêu thụ.
+* Công suất hiện hữu và công suất mới.
+* Tỷ lệ sử dụng công suất.
+* Giá bán bình quân.
+* Chi phí sản xuất.
+* Xuất nhập khẩu.
+* Cơ cấu sản phẩm.
+* Tỷ trọng sản phẩm giá trị gia tăng.
+
+Phân biệt tốc độ tăng trưởng sản lượng, giá trị thị trường và doanh thu doanh nghiệp.
+
+Xây dựng ba kịch bản:
+
+Kịch bản cơ sở (Base): Dựa trên các xu hướng và bằng chứng có xác suất xảy ra tương đối cao nhất.
+
+Kịch bản tích cực (Bull): Các điều kiện về cầu, công suất, giá bán hoặc chi phí diễn biến thuận lợi hơn trường hợp cơ sở.
+
+Kịch bản tiêu cực (Bear): Tăng trưởng cầu yếu, cung dư thừa, cạnh tranh giá hoặc chi phí gia tăng làm suy giảm lợi nhuận.
+
+Đối với mỗi kịch bản, trình bày:
+
+* Giả định đầu vào.
+* Cơ sở của giả định.
+* Cơ chế tác động.
+* Dự báo đầu ra.
+* Điều kiện xác nhận hoặc bác bỏ.
+
+Không tự gán xác suất kịch bản khi thiếu cơ sở định lượng.
+
+⸻
+
+PHẦN VII. DOANH NGHIỆP, ĐỊNH GIÁ VÀ KHUYẾN NGHỊ
+
+Chương 14. Phân tích doanh nghiệp trọng điểm
+
+Dự kiến 3 trang
+
+Chỉ lựa chọn doanh nghiệp có mức độ liên quan thực chất đến ngành, ưu tiên tính minh bạch dữ liệu và khả năng đầu tư.
+
+Đối với từng doanh nghiệp, phân tích:
+
+1. Mô hình kinh doanh và sản phẩm.
+2. Tỷ trọng doanh thu, lợi nhuận và tài sản liên quan đến thủy tinh.
+3. Công suất và hiệu quả vận hành.
+4. Lợi thế cạnh tranh.
+5. Tăng trưởng doanh thu theo sản lượng, giá bán và cơ cấu sản phẩm.
+6. Biên lợi nhuận gộp, EBITDA và lợi nhuận sau thuế.
+7. ROIC, ROE, dòng tiền hoạt động và dòng tiền tự do.
+8. Đầu tư mở rộng, khấu hao, nợ vay và nhu cầu vốn lưu động.
+9. Khả năng hưởng lợi từ từng kịch bản ngành.
+10. Rủi ro riêng của doanh nghiệp.
+
+Yêu cầu đặc biệt: Với doanh nghiệp đa ngành, tách riêng hoạt động thủy tinh. Không mặc định toàn bộ doanh nghiệp hưởng lợi tương ứng với tốc độ tăng trưởng của ngành kính.
+
+Chương 15. Định giá và sàng lọc cổ phiếu
+
+Dự kiến 3 trang
+
+Áp dụng phương pháp phù hợp với từng mô hình kinh doanh:
+
+* P/E với lợi nhuận được chuẩn hóa.
+* EV/EBITDA đối với doanh nghiệp sản xuất có dữ liệu phù hợp.
+* P/B trong trường hợp có cơ sở kinh tế rõ ràng.
+* DCF khi đủ dữ liệu dòng tiền và dự báo.
+* SOTP đối với doanh nghiệp đa ngành.
+
+Cần đánh giá tính tương đồng của các doanh nghiệp so sánh.
+
+Không so sánh máy móc bội số định giá của kính nổi với kính gia công, bao bì thủy tinh hoặc doanh nghiệp đa ngành.
+
+Xây dựng bảng xếp hạng cơ hội đầu tư dựa trên:
+
+* Triển vọng lợi nhuận.
+* Độ bền lợi thế cạnh tranh.
+* Khả năng tạo dòng tiền.
+* Mức độ hấp dẫn của định giá.
+* Catalyst có thể kiểm chứng.
+* Rủi ro suy giảm giá trị.
+* Thanh khoản cổ phiếu và khả năng đầu tư thực tế.
+
+Không đưa khuyến nghị giá mục tiêu khi thiếu dữ liệu cần thiết để định giá có thể kiểm toán.
+
+Chương 16. Chiến lược đầu tư, Catalyst và rủi ro
+
+Dự kiến 2 trang
+
+Đưa ra kết luận cuối cùng về:
+
+* Phân khúc triển vọng nhất.
+* Giai đoạn chu kỳ của ngành.
+* Những doanh nghiệp đáng theo dõi.
+* Điều kiện hình thành cơ hội đầu tư.
+* Catalyst trong ngắn, trung và dài hạn.
+* Các rủi ro có thể làm sai lệch dự báo.
+* Chỉ báo cần cập nhật định kỳ.
+
+Phải phân biệt:
+
+Catalyst cơ bản: Tác động trực tiếp hoặc có thể định lượng tới dòng tiền, lợi nhuận hay hiệu quả vốn.
+
+Catalyst định giá: Làm thay đổi kỳ vọng và bội số định giá nhưng chưa chắc cải thiện lợi nhuận.
+
+Catalyst chưa xác nhận: Thông tin có tiềm năng nhưng chưa đủ bằng chứng, không được trình bày như sự kiện chắc chắn.
+
+Kết luận phải có điều kiện rõ ràng để nâng, hạ hoặc đảo chiều quan điểm đầu tư.
+
+⸻
+
+PHẦN VIII. PHƯƠNG PHÁP NGHIÊN CỨU VÀ KIỂM SOÁT CHẤT LƯỢNG
+
+A. Quy tắc sử dụng dữ liệu
+
+Thứ tự ưu tiên nguồn:
+
+Cấp 1 — Nguồn chính thức
+
+* Bộ Xây dựng và các cơ quan chuyên môn.
+* Cục Thống kê và nguồn thống kê quốc gia.
+* Cơ quan Hải quan Việt Nam.
+* Văn bản quy phạm pháp luật và tiêu chuẩn chính thức.
+* Báo cáo tài chính kiểm toán và tài liệu công bố của doanh nghiệp.
+* Cơ sở dữ liệu UN Comtrade và các tổ chức quốc tế có thẩm quyền.
+
+Cấp 2 — Nguồn chuyên ngành
+
+* Hiệp hội ngành nghề.
+* Tổ chức nghiên cứu công nghiệp.
+* Báo cáo nghiên cứu của công ty chứng khoán.
+* Báo cáo thường niên và thông tin từ doanh nghiệp cùng ngành.
+* Cơ sở dữ liệu thương mại và giá nguyên liệu.
+
+Cấp 3 — Nguồn tham khảo bổ sung
+
+* Báo chí kinh tế.
+* Phỏng vấn chuyên gia.
+* Thông tin từ nhà cung cấp hoặc khách hàng.
+* Các nghiên cứu thị trường thương mại.
+
+Nguồn cấp 3 không được sử dụng như bằng chứng duy nhất cho các kết luận định lượng trọng yếu khi chưa kiểm chứng.
+
+Mỗi dữ liệu quan trọng cần kèm nguồn, ngày công bố, kỳ dữ liệu và đơn vị.
+
+B. Quy tắc kiểm định số liệu
+
+1. Không bịa số liệu và không tự điền dữ liệu còn thiếu.
+2. Phân biệt số liệu thực tế, dự báo, ước tính và dữ liệu đại diện.
+3. Không gộp dữ liệu khác đơn vị hoặc khác chủng loại sản phẩm.
+4. Không dùng thay đổi doanh thu để đại diện trực tiếp cho thay đổi sản lượng.
+5. Không nhầm công suất thiết kế với sản lượng vận hành.
+6. Không tính trùng giá trị sản xuất giữa công đoạn nguyên liệu và thành phẩm.
+7. Không sử dụng đơn giá nhập khẩu bình quân làm giá bán nội địa nếu chưa kiểm tra tính tương đồng.
+8. Đối chiếu thông tin giữa nguồn chính thức, doanh nghiệp và số liệu thương mại.
+9. Với dữ liệu thiếu, nêu rõ khoảng trống, hệ quả và phương án kiểm chứng.
+10. Gắn nhãn độ tin cậy dữ liệu: Cao, Trung bình hoặc Thấp, kèm lý do.
+
+C. Hệ thống phản biện đa chuyên gia
+
+Trước khi xuất bản, thực hiện năm vòng phản biện độc lập.
+
+Chuyên gia 1 — Industry Analyst
+
+Đánh giá phạm vi ngành, công nghệ, chuỗi giá trị, công suất và cung–cầu. Phát hiện việc gộp sai phân khúc hoặc thiếu doanh nghiệp quan trọng.
+
+Chuyên gia 2 — Financial & Quant Analyst
+
+Kiểm tra công thức, nguồn số liệu, tăng trưởng, mô hình lợi nhuận, định giá và độ nhạy. Tìm những giả định không có căn cứ.
+
+Chuyên gia 3 — Macro & Policy Analyst
+
+Kiểm tra ảnh hưởng kinh tế vĩ mô, xây dựng, thương mại, năng lượng và pháp lý. Phân biệt chính sách đã có hiệu lực với đề xuất hoặc dự thảo.
+
+Chuyên gia 4 — Investment Committee Critic
+
+Phản biện luận điểm đầu tư:
+
+* Thị trường đã phản ánh triển vọng tích cực vào giá hay chưa?
+* Những luận điểm nào chỉ là kỳ vọng?
+* Kịch bản nào có thể khiến luận điểm đầu tư thất bại?
+* Đâu là bằng chứng có sức thuyết phục lớn nhất để thay đổi khuyến nghị?
+
+Chuyên gia 5 — Research Editor & Optimizer
+
+Chuẩn hóa bố cục, thuật ngữ, biểu đồ và văn phong. Loại bỏ thông tin lặp lại, các nhận định chung chung và những kết luận không có hàm ý đầu tư.
+
+Chỉ được kết luận sau khi tổng hợp và xử lý các phản biện trọng yếu.
+
+⸻
+
+PHẦN IX. TIÊU CHUẨN ĐẦU RA
+
+1. Tiêu chuẩn nội dung
+
+Mỗi luận điểm quan trọng phải có cấu trúc:
+
+Luận điểm → Bằng chứng → Cơ chế tác động → Hàm ý đối với lợi nhuận/định giá → Điều kiện kiểm chứng.
+
+Không sử dụng các câu như “ngành có nhiều tiềm năng”, “triển vọng tích cực”, “nhu cầu tăng trưởng mạnh” nếu không giải thích được cơ sở định lượng hoặc cơ chế kinh tế.
+
+2. Tiêu chuẩn biểu đồ
+
+Tối thiểu phải thiết kế các nhóm biểu đồ:
+
+* Quy mô và tăng trưởng ngành.
+* Chuỗi giá trị và dòng chảy sản phẩm.
+* Công suất sản xuất theo doanh nghiệp.
+* Cân đối cung–cầu lịch sử và dự báo.
+* Cơ cấu tiêu thụ theo lĩnh vực.
+* Xuất nhập khẩu theo phân khúc.
+* Giá bán và chi phí đầu vào.
+* Cơ cấu chi phí sản xuất.
+* Biên lợi nhuận và hiệu quả sử dụng công suất.
+* Bản đồ cạnh tranh.
+* Mức độ hấp dẫn của từng phân khúc.
+* Ba kịch bản dự báo.
+* Định giá và xếp hạng doanh nghiệp.
+* Bản đồ Catalyst và rủi ro.
+
+Mỗi biểu đồ phải có tiêu đề mang thông điệp phân tích, chú thích đơn vị, thời gian và nguồn.
+
+3. Tiêu chuẩn trình bày
+
+* Phong cách ASEANSC Research / Institutional Research.
+* Thiết kế chuyên nghiệp, sạch, ưu tiên khả năng đọc.
+* Màu chủ đạo: đỏ #C80016, xám sáng #E5E7EB, đen và trắng.
+* Tránh trang trí không đóng góp cho nội dung phân tích.
+* Tập trung vào biểu đồ, bảng so sánh và sơ đồ kinh tế ngành.
+* Một trang chỉ nên có một thông điệp phân tích trọng tâm.
+* Tiêu đề phải thể hiện kết luận, không chỉ đặt tên chủ đề.
+* Sử dụng tiếng Việt chuẩn ngành tài chính và công nghiệp.
+
+4. Quy trình xuất bản
+
+Thực hiện theo thứ tự:
+
+Bước 1: Lập danh mục tài liệu và xác định phạm vi nghiên cứu.
+
+Bước 2: Xây dựng bảng dữ liệu gốc, phân loại nguồn và kiểm chứng số liệu.
+
+Bước 3: Hoàn thiện báo cáo hiện trạng, chuỗi giá trị và cung–cầu.
+
+Bước 4: Xây dựng mô hình lợi nhuận và dự báo theo ba kịch bản.
+
+Bước 5: Liên kết triển vọng ngành với doanh nghiệp và định giá.
+
+Bước 6: Thực hiện phản biện đa chuyên gia và rà soát sai lệch.
+
+Bước 7: Hoàn thiện báo cáo và phụ lục nguồn dữ liệu.
+
+Sản phẩm cần bàn giao:
+
+1. Báo cáo phân tích ngành hoàn chỉnh.
+2. Bộ dữ liệu và mô hình tính toán có khả năng kiểm toán.
+3. Danh mục nguồn và mức độ tin cậy.
+4. Bảng dự báo ba kịch bản.
+5. Bảng xếp hạng doanh nghiệp và cơ hội đầu tư.
+6. Danh sách các chỉ báo cần theo dõi sau khi phát hành.
+
+MỤC TIÊU CUỐI CÙNG
+
+Báo cáo không chỉ mô tả ngành thủy tinh Việt Nam mà phải chứng minh hoặc bác bỏ một luận điểm đầu tư cụ thể.
+
+Tiêu chuẩn thành công là người đọc hiểu được ngành đang ở đâu trong chu kỳ, lợi nhuận sẽ biến động theo cơ chế nào, doanh nghiệp nào hưởng lợi hoặc chịu rủi ro và những điều kiện nào khiến quyết định đầu tư cần thay đổi.

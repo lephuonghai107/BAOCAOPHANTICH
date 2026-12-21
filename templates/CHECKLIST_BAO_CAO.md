@@ -1,0 +1,13 @@
+# Checklist nghiệm thu báo cáo
+- [ ] Bìa sạch, không note/badge, khuyến nghị và vùng giá rõ
+- [ ] Trang 2 đúng format mẫu, phân tích sâu hướng tích cực
+- [ ] Mục lục đủ chương, dòng kết luận, liên kết đúng trang
+- [ ] Cổ đông đồ thị tròn từng tỷ lệ; hệ sinh thái sơ đồ tổ chức kèm tỷ lệ
+- [ ] Hiệu quả kinh doanh doanh thu + lợi nhuận cùng đồ thị, kỳ mới nhất
+- [ ] Mọi slide hai đồ thị liên quan, không lặp, không trộn thang
+- [ ] Dự phóng/KQKD kèm so sánh cùng kỳ
+- [ ] Slide thời gian là dòng thời gian chi tiết
+- [ ] Luận điểm đồng bộ tích cực; rủi ro phần riêng infographic ngưỡng
+- [ ] Định giá cầu nối rõ, không vẽ EPS và giá cùng trục gây mất dữ liệu
+- [ ] Không chữ đè, không thuật ngữ Anh, không note nội bộ
+- [ ] PDF, ảnh 4K, bookmark, lớp chữ đã kiểm
